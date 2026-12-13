@@ -10,7 +10,7 @@ Currently studying Computer Science with a focus on High-Performance Computing (
 
 ### Pinned Projects
 *   **[Waddle](https://github.com/eequaled/waddle):** An intelligent system activity tracker (ETW) running silently in the background. Currently on pause, but I want to turn it into a local Jarvis.
-*   **go-lance-vector:** A custom Go vector database wrapper with P99 <20ms latency. Built because I needed a high-performance solution at the time.
+*   **[model-deployment](https://github.com/eequaled/model-deployment):** Florence-2 OCR on CPU with ONNX, quantization sweeps and benchmarks.
 *   **[GLMproxy](https://github.com/eequaled/GLMproxy):** A very fast, zero-dependency proxy that routes LLM usage across different API providers.
 
 Check my other projects! (I won't be editing this readme every time unless I automate it lmao)
