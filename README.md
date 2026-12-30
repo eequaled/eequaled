@@ -6,6 +6,9 @@ My focus is on optimization—whether that's reducing CPU usage to 1%, optimizin
 
 Im a hobbyist toolmaker. I'm not going to reinvent the wheel when there are better recipes out there, but if a tool is useful and doesn't exist yet, I want to make it. And who doesn't like working on cool projects xd.
 
+## Discord Status
+![Discord Status](https://lanyard.cnrad.dev/api/573623326371741700?animated=true&showDisplayName=true&hideTimestamp=true)
+
 Currently studying Computer Science with a focus on High-Performance Computing (HPC) and system architecture. Always interested in the current advances of math and computer science. 
 
 ### Pinned Projects
@@ -15,6 +18,5 @@ Currently studying Computer Science with a focus on High-Performance Computing (
 
 Check my other projects! (I won't be editing this readme every time unless I automate it lmao)
 
-## Discord Status
-![Discord Status](https://lanyard.cnrad.dev/api/573623326371741700?animated=true&showDisplayName=true&hideTimestamp=true)
+
 
