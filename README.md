@@ -18,5 +18,3 @@ Check my other projects! (I won't be editing this readme every time unless I aut
 ## Discord Status
 ![Discord Status](https://lanyard.cnrad.dev/api/573623326371741700?animated=true&showDisplayName=true&hideTimestamp=true)
 
-## AniList
-![AniList Stats](https://api.anicards.alpha49.com/card.svg?cardType=animeStats&userId=6708153&colorPreset=anilistDark)
