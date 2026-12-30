@@ -14,3 +14,6 @@ Currently studying Computer Science with a focus on High-Performance Computing (
 *   **[GLMproxy](https://github.com/eequaled/GLMproxy):** A very fast, zero-dependency proxy that routes LLM usage across different API providers.
 
 Check my other projects! (I won't be editing this readme every time unless I automate it lmao)
+
+## Discord Status
+![Discord Status](https://lanyard.cnrad.dev/api/573623326371741700?animated=true&showDisplayName=true&hideTimestamp=true)
